@@ -16,6 +16,13 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    // Status colors
+    success: '#22C55E',
+    error: '#EF4444',
+    warning: '#F59E0B',
+    // Card colors
+    cardBackground: '#F8FAFC',
+    cardBorder: '#E2E8F0',
   },
   dark: {
     text: '#ECEDEE',
@@ -24,6 +31,13 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    // Status colors
+    success: '#22C55E',
+    error: '#EF4444',
+    warning: '#F59E0B',
+    // Card colors
+    cardBackground: '#1E2124',
+    cardBorder: '#2D3135',
   },
 };
 

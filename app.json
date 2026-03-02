@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "certificate-detection",
+    "name": "TrustCert",
     "slug": "certificate-detection",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -37,6 +37,18 @@
           "dark": {
             "backgroundColor": "#000000"
           }
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to scan QR codes on certificates"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to select certificate images"
         }
       ]
     ],

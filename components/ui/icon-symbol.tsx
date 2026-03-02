@@ -14,10 +14,29 @@ type IconSymbolName = keyof typeof MAPPING;
  * - see SF Symbols in the [SF Symbols](https://developer.apple.com/sf-symbols/) app.
  */
 const MAPPING = {
+  // Existing
   'house.fill': 'home',
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  // Certificate app icons
+  'qrcode.viewfinder': 'qr-code-scanner',
+  'clock.fill': 'history',
+  'photo.fill': 'image',
+  'doc.fill': 'description',
+  'checkmark.circle.fill': 'check-circle',
+  'xmark.circle.fill': 'cancel',
+  'exclamationmark.triangle.fill': 'warning',
+  'arrow.down.doc.fill': 'file-download',
+  'camera.fill': 'camera-alt',
+  'bolt.fill': 'flash-on',
+  'bolt.slash.fill': 'flash-off',
+  'xmark': 'close',
+  'doc.text.fill': 'article',
+  'signature': 'draw',
+  'cpu': 'memory',
+  'arrow.clockwise': 'refresh',
+  'trash.fill': 'delete',
 } as IconMapping;
 
 /**
